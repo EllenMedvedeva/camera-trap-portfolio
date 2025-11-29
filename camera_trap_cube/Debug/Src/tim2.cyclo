@@ -1,0 +1,3 @@
+../Src/tim2.c:6:6:initTIM2	1
+../Src/tim2.c:26:6:resetTIM2	1
+../Src/tim2.c:36:6:testTIM2	2

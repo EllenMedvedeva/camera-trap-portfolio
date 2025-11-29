@@ -1,0 +1,10 @@
+../Src/main.c:77:5:main	808	static
+../Src/main.c:461:6:initClk	4	static
+../Src/main.c:498:6:DCMI_IRQHandler	4	static
+../Src/main.c:531:6:send_frame_2_W5500	544	static
+../Src/main.c:584:23:rgb565_to_y	24	static
+../Src/main.c:591:6:convert_frames_to_gray	24	static
+../Src/main.c:605:6:send_frame_Y1_W5500	552	static
+../Src/main.c:659:6:detect_motion	32	static
+../Src/main.c:682:6:send_frame_mqtt	16	static
+../Src/main.c:722:6:send_page_1	1616	static

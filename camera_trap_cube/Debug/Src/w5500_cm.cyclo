@@ -1,0 +1,6 @@
+../Src/w5500_cm.c:9:6:reset_W5500	3
+../Src/w5500_cm.c:36:6:W5500_Select	1
+../Src/w5500_cm.c:40:6:W5500_Unselect	2
+../Src/w5500_cm.c:45:9:W5500_ReadByte	1
+../Src/w5500_cm.c:49:6:W5500_WriteByte	1
+../Src/w5500_cm.c:53:6:init_W5500	2

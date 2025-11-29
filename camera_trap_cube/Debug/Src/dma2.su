@@ -1,0 +1,6 @@
+D:/Program Files/STM32CubeIDE_1.15.1/workspace_1.15.1/diplom_v1.3/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	16	static,ignoring_inline_asm
+D:/Program Files/STM32CubeIDE_1.15.1/workspace_1.15.1/diplom_v1.3/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	16	static
+../Src/dma2.c:16:6:initDMA2_DCMI	8	static
+../Src/dma2.c:72:6:DMA2_Stream1_IRQHandler	16	static
+../Src/dma2.c:104:6:initDMA2_SPI4	8	static
+../Src/dma2.c:161:6:DMA2_Stream4_IRQHandler	16	static

@@ -1,0 +1,7 @@
+../Src/i2c.c:3:6:initI2C	4	static
+../Src/i2c.c:44:10:I2C_recieve_phys_reg	24	static
+../Src/i2c.c:201:6:I2C_transmit_phys_reg	24	static
+../Src/i2c.c:275:10:I2C_recieve_logic_reg	24	static
+../Src/i2c.c:284:6:I2C_transmit_logic_reg	16	static
+../Src/i2c.c:291:6:testI2C	4	static
+../Src/i2c.c:297:6:I2C_transmit_check_logic_reg	24	static

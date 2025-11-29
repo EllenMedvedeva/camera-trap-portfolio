@@ -1,0 +1,16 @@
+../Src/W5500_Src/socket.c:115:8:socket	32	static
+../Src/W5500_Src/socket.c:208:8:close	16	static
+../Src/W5500_Src/socket.c:251:8:listen	16	static
+../Src/W5500_Src/socket.c:267:8:connect	24	static
+../Src/W5500_Src/socket.c:307:8:disconnect	16	static
+../Src/W5500_Src/socket.c:327:9:send	24	static
+../Src/W5500_Src/socket.c:397:9:send_dma	24	static
+../Src/W5500_Src/socket.c:497:9:recv	32	static
+../Src/W5500_Src/socket.c:602:9:sendto	32	static
+../Src/W5500_Src/socket.c:706:9:recvfrom	40	static
+../Src/W5500_Src/socket.c:888:9:ctlsocket	24	static
+../Src/W5500_Src/socket.c:934:9:setsockopt	16	static
+../Src/W5500_Src/socket.c:987:9:getsockopt	24	static
+../Src/W5500_Src/socket.c:1047:9:is_socket_sending	16	static
+../Src/W5500_Src/socket.c:1052:6:set_socket_sending	16	static
+../Src/W5500_Src/socket.c:1057:6:clear_socket_sending	16	static

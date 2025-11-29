@@ -1,0 +1,3 @@
+D:/Program Files/STM32CubeIDE_1.15.1/workspace_1.15.1/diplom_v1.3/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+D:/Program Files/STM32CubeIDE_1.15.1/workspace_1.15.1/diplom_v1.3/CMSIS/Include/core_cm4.h:1814:22:__NVIC_SetPriority	2
+../Src/dcmi.c:3:6:initDCMI	1

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Фотоловушка</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 10px 0 0 0;
+            font-size: 12px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        h1 {
+            text-align: center;
+            margin: 8px 0;
+            font-size: 30px;
+            font-weight: bold;
+            color: #d60033;
+        }
+        .section-title {
+            text-align: left;
+            font-weight: 700;
+            font-size: 16px;
+            width: 1020px;
+            margin: 10px auto 5px auto;
+            padding-left: 35px;
+            box-sizing: border-box;
+            color: #e52b50;
+        }
+        table {
+            border-collapse: collapse;
+            width: 950px;
+            margin: 5px auto 15px auto;
+            font-size: 12px;
+            table-layout: fixed;
+        }
+        th, td {
+            border: 1px solid #aaa;
+            padding: 2px 4px;
+            text-align: center;
+            height: 22px;
+        }
+        th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+        }
+        .notes-cell {
+            line-height: 1.1;
+            font-size: 11px;
+            padding: 0 4px;
+        }
+        .note-line {
+            display: block;
+            margin: 0;
+            padding: 0;
+        }
+        input[type="number"] {
+            width: 42px;
+            height: 18px;
+            text-align: center;
+            margin: 0;
+            padding: 1px 2px;
+            font-size: 11px;
+            border: 1px solid #ccc;
+        }
+        input[type="text"] {
+            width: 150px;
+            height: 18px;
+            text-align: center;
+            font-size: 11px;
+            padding: 1px 2px;
+        }
+        input[type="password"] {
+            width: 80px;
+            height: 18px;
+            font-size: 11px;
+        }
+        .controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 5px 0 10px 0;
+            gap: 15px;
+            width: 950px;
+        }
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .buttons button {
+            padding: 4px 14px;
+            font-size: 12px;
+            background-color: #e0e0e0;
+            border: 1px solid #aaa;
+            color: #333;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            border-radius: 4px;
+        }
+        .buttons button:hover {
+            background-color: #ffc0cb;
+            border-color: #e52b50;
+        }
+        .errors {
+            border: 1px solid #ccc;
+            padding: 6px;
+            min-height: 32px;
+            margin: 10px auto 30px auto;
+            width: 970px;
+            font-size: 12px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        footer {
+            text-align: center;
+            padding: 8px 0;
+            font-size: 12px;
+            width: 100%;
+            background-color: #f0f0f0;
+            margin-top: auto;
+        }
+        .content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-grow: 1;
+            width: 100%;
+        }
+        .password-label {
+            font-weight: 600;
+            font-size: 16px;
+            color: #e52b50;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>ФОТОЛОВУШКА</h1>
+
+        <!-- Сетевые настройки -->
+        <div class="section-title">Network Settings</div>
+        <table>
+            <tr>
+                <th style="width: 120px">Setting</th>
+                <th style="width: 150px">Current value</th>
+                <th style="width: 400px">New value</th>
+                <th style="width: 280px">Notes</th>
+            </tr>
+            <tr>
+                <td>Source IP</td>
+                <td>192.168.0.2</td>
+                <td>
+                    <input type="number" min="0" max="255" value="192">.
+                    <input type="number" min="0" max="255" value="168">.
+                    <input type="number" min="0" max="255" value="0">.
+                    <input type="number" min="0" max="255" value="2">
+                </td>
+                <td class="notes-cell">
+                    <span class="note-line">The IP address of the "Фотоловушка" device</span>
+                    <span class="note-line">(0-255)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Destination IP</td>
+                <td>192.168.0.1</td>
+                <td>
+                    <input type="number" min="0" max="255" value="192">.
+                    <input type="number" min="0" max="255" value="168">.
+                    <input type="number" min="0" max="255" value="0">.
+                    <input type="number" min="0" max="255" value="1">
+                </td>
+                <td class="notes-cell">
+                    <span class="note-line">The IP address of the PC for management</span>
+                    <span class="note-line">(0-255)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Gate</td>
+                <td>192.168.0.1</td>
+                <td>
+                    <input type="number" min="0" max="255" value="192">.
+                    <input type="number" min="0" max="255" value="168">.
+                    <input type="number" min="0" max="255" value="0">.
+                    <input type="number" min="0" max="255" value="1">
+                </td>
+                <td class="notes-cell">
+                    <span class="note-line">(0-255)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Mask</td>
+                <td>255.255.255.0</td>
+                <td>
+                    <input type="number" min="0" max="255" value="255">.
+                    <input type="number" min="0" max="255" value="255">.
+                    <input type="number" min="0" max="255" value="255">.
+                    <input type="number" min="0" max="255" value="0">
+                </td>
+                <td class="notes-cell">
+                    <span class="note-line">(0-255)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>MQTT Broker IP</td>
+                <td>192.168.0.1</td>
+                <td>
+                    <input type="number" min="0" max="255" value="192">.
+                    <input type="number" min="0" max="255" value="168">.
+                    <input type="number" min="0" max="255" value="0">.
+                    <input type="number" min="0" max="255" value="1">
+                </td>
+                <td class="notes-cell">
+                    <span class="note-line">The IP address of the MQTT broker</span>
+                    <span class="note-line">(0-255 для каждого октета)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>MQTT ID</td>
+                <td>camera_trap</td>
+                <td><input type="text" value="cam_01"></td>
+                <td class="notes-cell">
+                    <span class="note-line">ID of the "Фотоловушка" device</span>
+                    <span class="note-line">(a-z, 0-9, _)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>MQTT Topic</td>
+                <td>frame_topic</td>
+                <td><input type="text" value="home/cam"></td>
+                <td class="notes-cell">
+                    <span class="note-line">Name of the topic to publish</span>
+                    <span class="note-line">(a-z, /, _)</span>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Функциональные настройки -->
+        <div class="section-title">Functional settings</div>
+        <table>
+            <tr>
+                <th style="width: 200px">Setting</th>
+                <th style="width: 200px">Current value</th>
+                <th style="width: 200px">New value</th>
+                <th style="width: 350px">Notes</th>
+            </tr>
+            <tr>
+                <td>Pixel Step</td>
+                <td>10</td>
+                <td><input type="number" min="1" max="100" value="10"></td>
+                <td class="notes-cell">
+                    <span class="note-line">Pixel analysis step</span>
+                    <span class="note-line">(1-100, more = faster)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Pixel Difference Threshold</td>
+                <td>15</td>
+                <td><input type="number" min="0" max="255" value="15"></td>
+                <td class="notes-cell">
+                    <span class="note-line">Pixel difference threshold for analysis</span>
+                    <span class="note-line">(0-255, more = more sensitive)</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Frame Difference Threshold</td>
+                <td>5</td>
+                <td><input type="number" min="0" max="100" value="5"></td>
+                <td class="notes-cell">
+                    <span class="note-line">Frame difference threshold for analysis</span>
+                    <span class="note-line">(0-100, more = more sensitive)</span>
+                </td>
+            </tr>
+        </table>
+
+        <div class="controls">
+            <div class="password-label">Password: <input type="password" maxlength="8" size="8"></div>
+            <div class="buttons">
+                <button type="submit">Apply settings</button>
+                <button type="reset">Reset the form</button>
+            </div>
+        </div>
+
+        <div class="section-title">Messages</div>
+        <div class="errors">
+            <div style="text-align: left; width: 100%;">No changes</div>
+        </div>
+    </div>
+
+    <footer>"Фотоловушка на базе 2-мегапиксельной камеры", Медведева Е. ИУ4-82Б</footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+../Src/spi4.c:3:6:initSPI	1
+../Src/spi4.c:124:6:transmitSPI	10
+../Src/spi4.c:168:9:transmit_byte_SPI	3

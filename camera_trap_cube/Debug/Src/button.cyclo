@@ -1,0 +1,2 @@
+../Src/button.c:4:6:set_green_led	1
+../Src/button.c:26:6:set_red_led	1

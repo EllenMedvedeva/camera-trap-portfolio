@@ -1,0 +1,3 @@
+../Src/cam.c:6:6:hard_resetCAM	3
+../Src/cam.c:31:6:soft_resetCAM	2
+../Src/cam.c:48:6:settingsCAM	5
